@@ -81,5 +81,9 @@
   "environment.fontsAndColors.textEditor.font": "Cascadia Code",
   "environment.fontsAndColors.textEditor.fontSize": 10,
   "environment.fontsAndColors.xamlDesigner.font": "Consolas",
-  "environment.fontsAndColors.xamlDesigner.fontSize": 10
+  "environment.fontsAndColors.xamlDesigner.fontSize": 10,
+  "languages.xml.advanced.schemaCacheLocation": "%VsInstallDir%\\xml\\Schemas",
+  "languages.xml.formatting.formatOnEndTag": false,
+  "languages.xml.formatting.formatMixedContentByDefault": false,
+  "languages.xml.formatting.formatOnPaste": false
 }
