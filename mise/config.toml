@@ -1,14 +1,15 @@
 [tools]
 fzf = "0.75.0"
-gh = "2.104.0"
-rg = "15.2.0"
+gh = "2.106.0"
+rg = "16.0.0"
 zoxide = "0.10.0"
 fd = "10.5.2"
 node = "26.13.1"
-opencode = { version = "2.3.0", allow_builds = ["@opencode/cli"] }
-pnpm = "12.18.0"
+opencode = { version = "2.4.2", allow_builds = ["@opencode/cli"] }
+pnpm = "12.23.0"
 "github:bjarneo/cliamp" = "2.4.1"
 sqlite = "3.54.1"
+jq = "1.8.2"
 
 [settings]
 pin = true
