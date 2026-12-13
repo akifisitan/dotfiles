@@ -6,7 +6,7 @@
 # Environment variables
 $env:PYTHONDONTWRITEBYTECODE="1"
 $env:EDITOR="code --wait"
-$env:OPENCODE_CONFIG_DIR="$HOME\projects\dotfiles\opencode"
+$env:OPENCODE_CONFIG_DIR = [IO.Path]::GetFullPath("../opencode", (Split-Path (Get-Item -LiteralPath $PSCommandPath).ResolvedTarget))
 
 # Remove conflicting aliases
 Remove-Alias gc -Force

@@ -49,7 +49,7 @@ esac
 # opencode
 alias ocd="opencode"
 
-export OPENCODE_CONFIG_DIR="/mnt/c/Users/user/projects/dotfiles/opencode"
+export OPENCODE_CONFIG_DIR="${${(%):-%x}:A:h:h}/opencode"
 
 # Zsh tab completion
 autoload -Uz compinit

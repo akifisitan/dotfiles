@@ -1,5 +1,7 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "skills": ["{env:OPENCODE_CONFIG_DIR}/../agents/skills"],
+  "instructions": ["{env:OPENCODE_CONFIG_DIR}/../agents/AGENTS.md"],
   "lsp": false,
   "formatter": false,
 }
