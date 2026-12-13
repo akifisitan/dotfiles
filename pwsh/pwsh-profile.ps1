@@ -2,11 +2,11 @@
 # [Environment]::SetEnvironmentVariable("POWERSHELL_TELEMETRY_OPTOUT", "1", "User")
 # [Environment]::SetEnvironmentVariable("POWERSHELL_UPDATECHECK", "Off", "User")
 # [Environment]::SetEnvironmentVariable("DOTNET_CLI_TELEMETRY_OPTOUT", "1", "User")
+# [Environment]::SetEnvironmentVariable("OPENCODE_CONFIG_DIR", "$HOME\projects\dotfiles\opencode", "User")
 
 # Environment variables
 $env:PYTHONDONTWRITEBYTECODE="1"
 $env:EDITOR="code --wait"
-$env:OPENCODE_CONFIG_DIR = [IO.Path]::GetFullPath("../opencode", (Split-Path (Get-Item -LiteralPath $PSCommandPath).ResolvedTarget))
 
 # Remove conflicting aliases
 Remove-Alias gc -Force

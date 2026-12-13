@@ -2,6 +2,19 @@
   "$schema": "https://opencode.ai/config.json",
   "skills": ["{env:OPENCODE_CONFIG_DIR}/../agents/skills"],
   "instructions": ["{env:OPENCODE_CONFIG_DIR}/../agents/AGENTS.md"],
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": ["browse", "mcp"],
+        "cwd": "{env:USERPROFILE}",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  },
   "lsp": false,
   "formatter": false,
 }
