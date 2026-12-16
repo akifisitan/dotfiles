@@ -1,5 +1,5 @@
 [tools]
-fzf = "0.75.0"
+fzf = "0.76.0"
 gh = "2.107.0"
 rg = "16.0.0"
 zoxide = "0.11.0"
@@ -7,11 +7,10 @@ fd = "10.5.2"
 node = "26.15.0"
 opencode = "2.5.1"
 pnpm = "12.29.0"
-"github:bjarneo/cliamp" = "2.5.0"
 sqlite = "3.55.0"
 jq = "1.8.2"
-agy = "1.5.30"
-codex = "0.177.4"
+agy = "1.5.32"
+codex = "0.178.0"
 
 [settings]
 pin = true
