@@ -6,16 +6,15 @@ function New-AgentLink($Path, $Target) {
         if ($existing.LinkType -eq 'SymbolicLink' -and $existing.ResolvedTarget -eq $Target) { return }
         throw "Refusing to overwrite $Path"
     }
+    New-Item -ItemType Directory -Path (Split-Path $Path) -Force | Out-Null
     New-Item -ItemType SymbolicLink -Path $Path -Value $Target
 }
 
 $codex = Join-Path $HOME '.codex'
-New-Item -ItemType Directory -Path "$codex/skills" -Force | Out-Null
+$gemini = Join-Path $HOME '.gemini/config'
 
 New-AgentLink "$codex/AGENTS.md" (Join-Path $PSScriptRoot 'AGENTS.md')
 
-foreach ($skill in Get-ChildItem "$PSScriptRoot/skills" -Directory) {
-    if (Test-Path -LiteralPath "$($skill.FullName)/SKILL.md") {
-        New-AgentLink "$codex/skills/$($skill.Name)" $skill.FullName
-    }
-}
+# Codex and agy both read skills from ~/.agents/skills (agy via skills.json).
+New-AgentLink (Join-Path $HOME '.agents/skills') (Join-Path $PSScriptRoot 'skills')
+New-AgentLink "$gemini/skills.json" (Join-Path $PSScriptRoot 'gemini/skills.json')
