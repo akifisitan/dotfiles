@@ -10,3 +10,4 @@ description: Use when authoring C# code.
 - Never use primary constructors, except in positional records.
 - Always prefer async disposal if the class implements `IAsyncDisposable`. `await using` / `DisposeAsync()` instead of `using` / `Dispose()`. When using `ConfigureAwait(false)` with `IAsyncDisposable`, use `{name}Scope` for the variable name: `var stream = CreateStream(); await using var streamScope = stream.ConfigureAwait(false);`.
 - Prefer instance classes that implement interfaces and are injected into consumers over static methods. Static methods are only appropriate for small, stateless utility functions with no external dependencies.
+- Prefer TUnit when writing test code.

@@ -1,6 +1,6 @@
 ---
 name: lplan
-description: Aligns with the user on what to build and how before any code changes, presenting each choice as a numbered proposal. Use when the user asks for an lplan (Lucas plan).
+description: Aligns with the user on what to build and how before any code changes, presenting each choice as a numbered proposal. Use when the user asks for an lplan.
 ---
 
 # When the users asks for an lplan
@@ -52,6 +52,7 @@ We have two presentation options. Use the preferred technique only if your instr
 Never put `<details>` or any other HTML directly in your reply text. No host you run in is guaranteed to render it.
 
 ### Preferred presentation technique
+
 Write an inline visualization that is a list of the proposals, with each proposal having a <details> that contains the background section right next to it.  background sections always start collapsed.
 Do not repeat the proposals, you only write them once.
 
