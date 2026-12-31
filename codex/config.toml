@@ -1,3 +1,6 @@
 [features]
 daemon_auto_start = false
 omit_skill_descriptions = false
+
+[analytics]
+enabled = false

@@ -9,7 +9,7 @@ opencode = "2.7.0"
 pnpm = "12.31.0"
 sqlite = "3.55.0"
 jq = "1.8.2"
-agy = "1.6.6"
+agy = "1.6.7"
 codex = "0.180.0"
 
 [settings]
